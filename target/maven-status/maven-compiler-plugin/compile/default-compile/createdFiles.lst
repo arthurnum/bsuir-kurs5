@@ -1,0 +1,6 @@
+org/openjfx/App.class
+org/openjfx/Pfctl.class
+org/openjfx/SystemInfo.class
+module-info.class
+org/openjfx/DebugLog.class
+org/openjfx/Osascript.class
